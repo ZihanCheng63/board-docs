@@ -15,7 +15,7 @@ profile: tiny-AES-c
 安装依赖包
 
 ```
-sudo apt update; sudo apt install -y git make build-essential
+sudo apt update; sudo apt install -y wget tar zstd xz-utils git build-essential
 ```
 
 安装 ruyi 包管理器
